@@ -1,0 +1,18 @@
+{
+  "name": "loslibresleen",
+  "image": "mcr.microsoft.com/devcontainers/python:3.13-trixie@sha256:5bbf05ac5b550e812a3f7fb3c35c5e99131567f24fdb3e2d29525e5e1c6972a2",
+  "remoteUser": "root",
+  "containerUser": "root",
+  "customizations": {
+    "dap": {
+      "services": [
+        {
+          "name": "web",
+          "command": "cd /workspaces/repo && python3 -m http.server 8080 --bind 0.0.0.0",
+          "port": 8080,
+          "tunnel": true
+        }
+      ]
+    }
+  }
+}
